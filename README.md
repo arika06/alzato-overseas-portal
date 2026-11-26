@@ -1,42 +1,53 @@
-# 🎓 Alzato Overseas — Web Portal & Lead Management System
+# 🏢 Alzato Overseas — Web Portal & Lead Management System
 
-An interactive, responsive frontend web application developed as part of the **UI/Frontend Developer Internship** at **The HOCH (Color Sky Technologies)** for the client **Alzato Overseas** (Study-Abroad & Visa Consultancy).
+> **Client Engagement Deliverable**  
+> Developed for **The HOCH (Color Sky Technologies)**, Hyderabad  
+> **Client:** Alzato Overseas (Study-Abroad & Visa Consultancy)  
+> **Author / Developer:** Velpula Harika (UI/Frontend Developer)  
 
 ---
 
-## 📌 Project & Academic Metadata
+## 💼 Corporate Project Context
 
-| Field | Details |
+> **Note on Project Origin:**  
+> This project is a **commercial client deliverable developed at The HOCH (operating under Color Sky Technologies)** for their client **Alzato Overseas**. It is **not a college/classroom exercise or academic project**. All design tokens, workflow logic, lead capture modules, and CRM integration requirements were built to professional company standards as part of a live industry assignment.
+
+---
+
+## 📌 Project & Company Metadata
+
+| Field | Production Details |
 | :--- | :--- |
-| **Student / Developer** | **Velpula Harika** |
-| **Roll Number** | **2303A510I0** |
-| **Institution** | **SR University**, Department of Computer Science and Engineering / School of CS & AI |
+| **Developer** | **Velpula Harika** |
+| **Designation** | **UI/Frontend Developer** |
 | **Company** | **The HOCH (Color Sky Technologies)**, Hyderabad, Telangana |
-| **Internship Duration** | 1 September 2026 – 28 February 2027 (6 Months) |
-| **Industry Mentor** | Srinivas (The HOCH) |
-| **Faculty Mentor** | Dr. Rajesh Bingu (SR University) |
-| **Offer Letter Ref.** | `HO/HR/HYD/0046-A` |
+| **Admin Office** | Flat No. 101, Sripathi Enclave, Indira Park Road, RTC Cross Road, Hyderabad – 500020 |
+| **Client** | **Alzato Overseas** (Study Abroad & Visa Consultancy, Est. 2013) |
+| **Industry Mentor / Supervisor** | Srinivas (Project Lead, The HOCH) |
+| **Official Website** | [thehoch.in](https://thehoch.in) |
+| **Offer Letter Reference** | `HO/HR/HYD/0046-A` |
+| **Engagement Term** | September 2026 – February 2027 |
 
 ---
 
-## 🌟 Overview & Internship Connection
+## 🌟 Client Requirements & Project Scope
 
-During my internship at **The HOCH**, I was tasked with establishing the digital presence for **Alzato Overseas**, an established overseas education consultancy founded in 2013. 
+**The HOCH** was contracted by **Alzato Overseas** to revamp their digital lead acquisition funnel and student portal. As UI/Frontend Developer on this project, I was responsible for:
 
-1. **Phase 1 (Visual Identity & Graphic Design):** Designed campaign creatives including the official poster *"What is Alzato?"* featuring the brand slogan:  
-   > *"Alzato is not just a Consultancy, it's a bridge between your dream and destination."*
-2. **Phase 2 (Frontend Web Development):** Converted the design requirements and brand guidelines (Poppins typeface, warm orange `#E85D04` and cream `#FFFDF9` color palette) into a high-performance, accessible, and responsive web portal equipped with student self-service tools and an internal lead tracker for counselors.
+1. **Brand Identity & Creative Translation:** Translating the client's established branding, the *"What is Alzato?"* campaign assets, and the brand tagline (*"Alzato is not just a Consultancy, it's a bridge between your dream and destination"*) into modern web standards using the Poppins typeface and Alzato's warm orange (`#E85D04`) & cream (`#FFFDF9`) palette.
+2. **Interactive Student Self-Service Modules:** Building a responsive university and course explorer with multi-criteria filtering and a real-time eligibility assessment wizard.
+3. **Internal Counselor CRM / Lead Tracking System:** Implementing an internal management dashboard module for The HOCH and Alzato counseling teams to track, filter, update, and export student consultation leads.
 
 ---
 
-## 🚀 Key Modules & Features
+## 🚀 Key Modules & Implemented Features
 
-### 1. 🔍 Course & University Discovery Explorer
-* Real-time search by University Name, Location, or Degree Program.
+### 1. 🔍 Global University & Course Discovery Explorer
+* Real-time search across recognized global universities and programs.
 * Multi-criteria filtering by:
-  * **Country:** USA 🇺🇸, UK 🇬🇧, Canada 🇨🇦, Australia 🇦🇺, Germany 🇩🇪.
-  * **Degree Level:** Master's (MS/MBA), Bachelor's (BS), PhD.
-  * **Tuition Fee Slider:** Instant budget cutoff filter up to $60,000/year.
+  * **Country:** United States 🇺🇸, United Kingdom 🇬🇧, Canada 🇨🇦, Australia 🇦🇺, Germany 🇩🇪.
+  * **Degree Level:** Master's (MS/MBA), Bachelor's (BS), Doctorate (PhD).
+  * **Tuition Fee Slider:** Dynamic budget cutoff filter ranging from $10,000 to $60,000/year.
 * Dynamic card generation showing tuition, course length, intake seasons, and minimum IELTS requirements.
 
 ### 2. 🧮 Interactive 4-Step Eligibility & Visa Assessment Calculator
@@ -44,7 +55,7 @@ During my internship at **The HOCH**, I was tasked with establishing the digital
 * **Step 2:** Undergrad GPA / percentage and backlog records.
 * **Step 3:** Standardized English tests (IELTS, TOEFL, Duolingo).
 * **Step 4:** Professional work experience and financial capacity.
-* **Algorithm-Driven Results View:** Computes Academic Fit %, Language Competence %, and Visa Approval Index, categorizing the candidate into *High Probability*, *Moderate*, or *Conditional*, and recommending top-matched universities.
+* **Algorithm-Driven Results Engine:** Computes Academic Fit %, Language Competence %, and Visa Approval Index, categorizing the candidate into *High Probability*, *Moderate*, or *Conditional*, and recommending top-matched universities.
 
 ### 3. 📊 Counselor Lead Administration Dashboard (The HOCH Internal System)
 * Live tracking table of student consultation inquiries.
@@ -66,8 +77,8 @@ During my internship at **The HOCH**, I was tasked with establishing the digital
 
 ## 🛠️ Technology Stack
 
-* **Frontend:** HTML5 (Semantic), CSS3 (Custom Variables, Flexbox, CSS Grid, Media Queries), Modern JavaScript (ES6+ Modules, DOM API, LocalStorage API).
-* **Typography & Styling:** Google Fonts (*Poppins*), Custom Micro-interactions & CSS Animations.
+* **Frontend Architecture:** Semantic HTML5, Modern CSS3 (Custom Variables, Flexbox, CSS Grid, Responsive Breakpoints), Modern JavaScript (ES6+ Modules, DOM API, LocalStorage API).
+* **Typography & Design System:** Google Fonts (*Poppins*), Custom Micro-interactions & CSS Transitions.
 * **Architecture:** Mobile-First Responsive Design, Component-Oriented Scripting.
 * **Version Control:** Git & GitHub.
 
@@ -78,7 +89,7 @@ During my internship at **The HOCH**, I was tasked with establishing the digital
 ### Option 1: Direct Browser Launch
 Simply double-click `index.html` or open it with Google Chrome, Firefox, or Safari.
 
-### Option 2: Using Python Local Server (Recommended for Defense Viva)
+### Option 2: Using Python Local Server
 Open your terminal in this repository folder and run:
 
 ```bash
@@ -96,33 +107,34 @@ Right-click on `index.html` in VS Code and select **"Open with Live Server"**.
 
 ```
 alzato-overseas-portal/
-├── index.html              # Main HTML5 application structure
+├── index.html              # Production HTML5 web portal
 ├── css/
-│   └── style.css           # Responsive stylesheet with Alzato brand system
+│   └── style.css           # Responsive stylesheet with Alzato & The HOCH design system
 ├── js/
 │   ├── data.js             # University courses & initial student leads dataset
 │   └── app.js              # Application controller, calculator logic & form validation
-└── README.md               # Project documentation & viva defense notes
+└── README.md               # Technical documentation & corporate context
 ```
 
 ---
 
-## 🎯 Viva Defense & Examiner Q&A Cheat Sheet
+## 🎯 Technical Highlights & Architecture Notes
 
-### Q1: How does this project reflect your role as a UI/Frontend Developer Intern?
-> *"My internship at The HOCH bridged design and development. I began by designing the brand creative ('What is Alzato?' poster) adhering to Alzato's warm orange and cream identity with the Poppins font. I then transitioned into frontend engineering, implementing the responsive website, building the multi-step eligibility calculator, and creating an internal counselor lead tracking dashboard."*
+### Client-Side State Management & Persistence
+* Student inquiry submissions and counselor status updates are dynamically managed in JavaScript and persisted using the browser's `localStorage` API.
+* Submitting a consultation generates a unique client tracking ID (e.g., `ALZ-106`) and refreshes the counselor CRM view instantly without page reloads.
 
-### Q2: How did you implement the Eligibility Calculator algorithm?
-> *"The calculator evaluates candidate profiles through weighted parameters: academic GPA accounts for 45%, English exam scores account for 40%, and relevant work experience provides an additional boost of up to 15%. Backlogs apply an adjustment penalty. Based on the calculated visa probability index, the tool categorizes profiles and dynamically suggests matching universities from our dataset."*
+### Multi-Factor Weighted Scoring Engine
+* The eligibility calculator uses a multi-factor weighted scoring algorithm:
+  $$\text{Visa Index} = (\text{Academic Fit} \times 0.45) + (\text{Language Score} \times 0.40) + \text{Experience Bonus} - \text{Backlog Penalty}$$
+* Based on the index, the interface renders customized advice and filters matched university recommendations.
 
-### Q3: How is data managed and persisted?
-> *"User consultation bookings and lead status updates are managed dynamically in JavaScript and persisted using the browser's `localStorage` API. When a user submits a consultation request, client-side validation executes, a unique lead reference is generated (e.g., `ALZ-106`), and the counselor table immediately updates without requiring a full page reload."*
-
-### Q4: How is mobile responsiveness handled?
-> *"I implemented a mobile-first responsive layout utilizing CSS Grid and Flexbox with CSS custom properties. Media queries at `992px` and `768px` breakpoints reorganize the university cards, collapse the navigation bar into a toggleable hamburger menu, and adapt the calculator wizard for seamless handheld usage."*
+### Mobile-First Responsive Breakpoints
+* Responsive layouts engineered using CSS Grid and Flexbox with CSS custom properties. Media queries at `992px` and `768px` adapt the interface from desktop widescreen down to mobile handheld viewports.
 
 ---
 
-## 📄 License & Attribution
-Developed for the final defense viva at **SR University** in partial fulfillment of the **B.Tech (CSE)** degree program.  
-© 2026–2027 Velpula Harika • The HOCH (Color Sky Technologies).
+## 📄 Ownership & Attribution
+Developed and maintained as part of client solutions delivery by **The HOCH (Color Sky Technologies)**, Hyderabad, India.  
+All brand assets, trademarks, and campaigns for *Alzato Overseas* belong to their respective owners.  
+© 2026–2027 The HOCH (Color Sky Technologies) • UI/Frontend Development by Velpula Harika.
