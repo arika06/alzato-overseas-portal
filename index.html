@@ -1,0 +1,545 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Alzato Overseas | Study Abroad & Visa Consultancy</title>
+  <meta name="description" content="Alzato Overseas is a bridge between your dream and destination. Providing study abroad admissions, visa processing, and university counseling since 2013.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,300;0,400;0,500;0,600;0,700;1,400;1,600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+  <!-- Navigation Header -->
+  <header class="navbar" id="navbar">
+    <div class="nav-container">
+      <a href="#home" class="brand-logo">
+        <div class="logo-mark">A</div>
+        <div class="logo-text">
+          <span class="logo-title">ALZATO</span>
+          <span class="logo-sub">OVERSEAS</span>
+        </div>
+      </a>
+
+      <button class="mobile-toggle" id="mobileMenuBtn" aria-label="Toggle navigation">
+        <span class="bar"></span>
+        <span class="bar"></span>
+        <span class="bar"></span>
+      </button>
+
+      <nav class="nav-menu" id="navMenu">
+        <a href="#home" class="nav-link active">Home</a>
+        <a href="#services" class="nav-link">Services</a>
+        <a href="#universities" class="nav-link">Universities</a>
+        <a href="#calculator" class="nav-link">Eligibility Calculator</a>
+        <a href="#dashboard" class="nav-link badge-link">Counselor Portal</a>
+        <button class="btn btn-primary nav-cta" id="openConsultationModal">Book Consultation</button>
+      </nav>
+    </div>
+  </header>
+
+  <!-- Hero Section -->
+  <section class="hero" id="home">
+    <div class="hero-bg-shapes">
+      <div class="shape shape-1"></div>
+      <div class="shape shape-2"></div>
+    </div>
+    <div class="container hero-content">
+      <div class="hero-badge">Since 2013 • Trusted by 10,000+ Students</div>
+      <h1 class="hero-title">
+        Alzato is not just a <span class="highlight">Consultancy</span>,<br>
+        it's a <span class="gradient-text">bridge between your dream and destination</span>
+      </h1>
+      <p class="hero-subtitle">
+        Founded in 2013, Alzato Overseas has helped thousands of students achieve their global education dreams across top universities in the USA, UK, Canada, Australia, and Europe.
+      </p>
+
+      <div class="hero-actions">
+        <a href="#calculator" class="btn btn-primary btn-lg">Check Your Eligibility</a>
+        <a href="#universities" class="btn btn-outline btn-lg">Explore Universities</a>
+      </div>
+
+      <!-- Stats Banner -->
+      <div class="stats-grid">
+        <div class="stat-card">
+          <span class="stat-num" data-target="10000">10,000+</span>
+          <span class="stat-label">Students Guided</span>
+        </div>
+        <div class="stat-card">
+          <span class="stat-num" data-target="15">15+</span>
+          <span class="stat-label">Global Destinations</span>
+        </div>
+        <div class="stat-card">
+          <span class="stat-num" data-target="98">98.4%</span>
+          <span class="stat-label">Visa Approval Rate</span>
+        </div>
+        <div class="stat-card">
+          <span class="stat-num" data-target="12">12+</span>
+          <span class="stat-label">Years of Excellence</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Core Services -->
+  <section class="services-section" id="services">
+    <div class="container">
+      <div class="section-header text-center">
+        <span class="sub-heading">End-to-End Guidance</span>
+        <h2 class="section-title">Comprehensive Abroad Solutions</h2>
+        <p class="section-desc">From university shortlisting to post-landing settlement, we stand beside you at every step.</p>
+      </div>
+
+      <div class="services-grid">
+        <div class="service-card">
+          <div class="service-icon">🎓</div>
+          <h3>University Admissions</h3>
+          <p>Personalized profile evaluation, institution matching, and expert review of SOP, LOR, and resumes.</p>
+        </div>
+        <div class="service-card">
+          <div class="service-icon">🛂</div>
+          <h3>Visa & Immigration</h3>
+          <p>Mock visa interview drills, financial documentation verification, and standard embassy compliance.</p>
+        </div>
+        <div class="service-card">
+          <div class="service-icon">💰</div>
+          <h3>Scholarship Guidance</h3>
+          <p>Assistance in discovering merit-based international grants, university assistantships, and fee waivers.</p>
+        </div>
+        <div class="service-card">
+          <div class="service-icon">✈️</div>
+          <h3>Pre-Departure Briefing</h3>
+          <p>Forex currency assistance, student accommodation booking, and flight ticketing orientation.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- University Discovery & Course Explorer -->
+  <section class="universities-section" id="universities">
+    <div class="container">
+      <div class="section-header">
+        <span class="sub-heading">Global Catalog</span>
+        <h2 class="section-title">Explore Universities & Programs</h2>
+        <p class="section-desc">Search hundreds of recognized international programs tailored to your budget and interests.</p>
+      </div>
+
+      <!-- Filters Bar -->
+      <div class="filter-panel">
+        <div class="filter-group search-group">
+          <label for="searchQuery">Search University / Course</label>
+          <input type="text" id="searchQuery" placeholder="e.g. Computer Science, Oxford, Texas..." class="form-control">
+        </div>
+
+        <div class="filter-group">
+          <label for="countryFilter">Country</label>
+          <select id="countryFilter" class="form-control">
+            <option value="all">All Countries</option>
+            <option value="USA">United States (USA)</option>
+            <option value="UK">United Kingdom (UK)</option>
+            <option value="Canada">Canada</option>
+            <option value="Australia">Australia</option>
+            <option value="Germany">Germany</option>
+          </select>
+        </div>
+
+        <div class="filter-group">
+          <label for="degreeFilter">Degree Level</label>
+          <select id="degreeFilter" class="form-control">
+            <option value="all">All Degrees</option>
+            <option value="Master's">Master's (MS/MBA)</option>
+            <option value="Bachelor's">Bachelor's (BS/BBA)</option>
+            <option value="PhD">Doctorate / PhD</option>
+          </select>
+        </div>
+
+        <div class="filter-group">
+          <label for="maxBudget">Max Annual Tuition</label>
+          <div class="budget-slider-wrap">
+            <input type="range" id="maxBudget" min="10000" max="60000" step="5000" value="60000" class="range-slider">
+            <span id="budgetValue">$60,000 / year</span>
+          </div>
+        </div>
+      </div>
+
+      <!-- University Results Grid -->
+      <div class="results-meta">
+        <span id="resultsCount">Showing 8 universities</span>
+        <button id="resetFiltersBtn" class="btn-text">Reset Filters</button>
+      </div>
+
+      <div class="universities-grid" id="universitiesContainer">
+        <!-- Rendered dynamically via JavaScript -->
+      </div>
+    </div>
+  </section>
+
+  <!-- Interactive Eligibility & Visa Points Calculator -->
+  <section class="calculator-section" id="calculator">
+    <div class="container">
+      <div class="section-header text-center">
+        <span class="sub-heading">AI-Powered Assessment</span>
+        <h2 class="section-title">Instant Eligibility & Visa Calculator</h2>
+        <p class="section-desc">Assess your admission probability and visa qualification index in under 60 seconds.</p>
+      </div>
+
+      <div class="calculator-card">
+        <!-- Step Progress Bar -->
+        <div class="calc-progress-bar">
+          <div class="step-indicator active" data-step="1">
+            <div class="step-circle">1</div>
+            <span class="step-text">Target Destination</span>
+          </div>
+          <div class="step-connector"></div>
+          <div class="step-indicator" data-step="2">
+            <div class="step-circle">2</div>
+            <span class="step-text">Academics</span>
+          </div>
+          <div class="step-connector"></div>
+          <div class="step-indicator" data-step="3">
+            <div class="step-circle">3</div>
+            <span class="step-text">English Test</span>
+          </div>
+          <div class="step-connector"></div>
+          <div class="step-indicator" data-step="4">
+            <div class="step-circle">4</div>
+            <span class="step-text">Work & Experience</span>
+          </div>
+        </div>
+
+        <div class="calc-body">
+          <!-- Step 1 -->
+          <div class="calc-step active" id="calcStep1">
+            <h3 class="step-question">Where and what do you want to study?</h3>
+            <div class="form-grid">
+              <div class="form-group">
+                <label>Preferred Country</label>
+                <select id="calcCountry" class="form-control">
+                  <option value="USA">United States</option>
+                  <option value="UK">United Kingdom</option>
+                  <option value="Canada">Canada</option>
+                  <option value="Australia">Australia</option>
+                  <option value="Germany">Germany</option>
+                </select>
+              </div>
+              <div class="form-group">
+                <label>Intended Program</label>
+                <select id="calcProgram" class="form-control">
+                  <option value="ms">Master's (MS/M.Tech)</option>
+                  <option value="mba">MBA / Management</option>
+                  <option value="bs">Bachelor's Degree</option>
+                  <option value="phd">PhD / Research</option>
+                </select>
+              </div>
+            </div>
+            <div class="calc-actions">
+              <div></div>
+              <button class="btn btn-primary next-step-btn" data-next="2">Next: Academics &rarr;</button>
+            </div>
+          </div>
+
+          <!-- Step 2 -->
+          <div class="calc-step" id="calcStep2">
+            <h3 class="step-question">What is your academic standing?</h3>
+            <div class="form-grid">
+              <div class="form-group">
+                <label>Undergraduate / 12th Score (CGPA or %)</label>
+                <input type="number" id="calcGpa" class="form-control" placeholder="e.g. 8.2 (out of 10) or 82%" min="4" max="100" step="0.1" value="7.8">
+                <small class="field-hint">Enter either 10-point CGPA or % percentage</small>
+              </div>
+              <div class="form-group">
+                <label>Backlogs / Arrears (if any)</label>
+                <select id="calcBacklogs" class="form-control">
+                  <option value="0">0 Backlogs (Clean record)</option>
+                  <option value="1">1 - 2 Backlogs (Cleared)</option>
+                  <option value="3">3 - 5 Backlogs</option>
+                  <option value="6">More than 5 Backlogs</option>
+                </select>
+              </div>
+            </div>
+            <div class="calc-actions">
+              <button class="btn btn-outline prev-step-btn" data-prev="1">&larr; Back</button>
+              <button class="btn btn-primary next-step-btn" data-next="3">Next: Test Scores &rarr;</button>
+            </div>
+          </div>
+
+          <!-- Step 3 -->
+          <div class="calc-step" id="calcStep3">
+            <h3 class="step-question">English Proficiency & Standardized Tests</h3>
+            <div class="form-grid">
+              <div class="form-group">
+                <label>English Exam Type</label>
+                <select id="calcExamType" class="form-control">
+                  <option value="ielts">IELTS (Academic)</option>
+                  <option value="toefl">TOEFL iBT</option>
+                  <option value="duolingo">Duolingo English Test (DET)</option>
+                  <option value="none">Planning to take / Exempted</option>
+                </select>
+              </div>
+              <div class="form-group">
+                <label>Overall Score</label>
+                <input type="number" id="calcExamScore" class="form-control" placeholder="e.g. 7.0 for IELTS, 95 for TOEFL" min="0" max="160" step="0.5" value="7.0">
+              </div>
+            </div>
+            <div class="calc-actions">
+              <button class="btn btn-outline prev-step-btn" data-prev="2">&larr; Back</button>
+              <button class="btn btn-primary next-step-btn" data-next="4">Next: Experience &rarr;</button>
+            </div>
+          </div>
+
+          <!-- Step 4 -->
+          <div class="calc-step" id="calcStep4">
+            <h3 class="step-question">Professional Background & Financial Capacity</h3>
+            <div class="form-grid">
+              <div class="form-group">
+                <label>Relevant Work Experience</label>
+                <select id="calcExp" class="form-control">
+                  <option value="0">Fresher (0 - 6 months)</option>
+                  <option value="1">1 - 2 Years</option>
+                  <option value="3">3 - 5 Years</option>
+                  <option value="5">5+ Years</option>
+                </select>
+              </div>
+              <div class="form-group">
+                <label>Estimated Total Budget (Tuition + Living)</label>
+                <select id="calcFinances" class="form-control">
+                  <option value="moderate">₹15 - ₹25 Lakhs (Standard / Education Loan)</option>
+                  <option value="good">₹25 - ₹40 Lakhs (Comfortable)</option>
+                  <option value="high">₹40+ Lakhs (High Tier / Ivy Leagues)</option>
+                </select>
+              </div>
+            </div>
+            <div class="calc-actions">
+              <button class="btn btn-outline prev-step-btn" data-prev="3">&larr; Back</button>
+              <button class="btn btn-primary" id="computeScoreBtn">Compute Assessment Result &rarr;</button>
+            </div>
+          </div>
+
+          <!-- Result View -->
+          <div class="calc-result" id="calcResult" style="display: none;">
+            <div class="result-header">
+              <div class="result-badge" id="probabilityBadge">High Probability (88%)</div>
+              <h3 id="resultTitle">Outstanding Candidate Profile!</h3>
+              <p id="resultSummary">Your profile meets direct admission and visa approval requirements for leading institutions.</p>
+            </div>
+
+            <div class="result-metrics">
+              <div class="metric-box">
+                <span class="metric-val" id="metricAcademic">85%</span>
+                <span class="metric-label">Academic Fit</span>
+              </div>
+              <div class="metric-box">
+                <span class="metric-val" id="metricLanguage">90%</span>
+                <span class="metric-label">Language Competence</span>
+              </div>
+              <div class="metric-box">
+                <span class="metric-val" id="metricVisa">92%</span>
+                <span class="metric-label">Visa Approval Index</span>
+              </div>
+            </div>
+
+            <div class="matched-unis-box">
+              <h4>Recommended Target Universities For You:</h4>
+              <ul id="recommendedUniList" class="recommended-list">
+                <!-- Injected via JS -->
+              </ul>
+            </div>
+
+            <div class="result-footer-actions">
+              <button class="btn btn-outline" id="recalculateBtn">Recalculate</button>
+              <button class="btn btn-primary" id="applyWithProfileBtn">Book Counselor Review</button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Internal Counselor & Lead Management Dashboard -->
+  <section class="dashboard-section" id="dashboard">
+    <div class="container">
+      <div class="dashboard-card">
+        <div class="dash-top-bar">
+          <div>
+            <span class="dash-tag">The HOCH Internal System Module</span>
+            <h2 class="dash-title">Alzato Lead & Counselor Administration</h2>
+            <p class="dash-desc">Live tracker for student consultation requests and eligibility assessments.</p>
+          </div>
+          <div class="dash-actions">
+            <button class="btn btn-sm btn-outline" id="refreshLeadsBtn">↻ Refresh Data</button>
+            <button class="btn btn-sm btn-primary" id="exportLeadsBtn">Export CSV</button>
+          </div>
+        </div>
+
+        <!-- Dashboard KPIs -->
+        <div class="kpi-grid">
+          <div class="kpi-card">
+            <span class="kpi-title">Total Active Inquiries</span>
+            <span class="kpi-value" id="totalLeadsCount">142</span>
+            <span class="kpi-delta positive">+18% this month</span>
+          </div>
+          <div class="kpi-card">
+            <span class="kpi-title">Pending Consultations</span>
+            <span class="kpi-value" id="pendingLeadsCount">24</span>
+            <span class="kpi-delta neutral">Requires counselor call</span>
+          </div>
+          <div class="kpi-card">
+            <span class="kpi-title">Average Assessment Score</span>
+            <span class="kpi-value">84.2%</span>
+            <span class="kpi-delta positive">High visa feasibility</span>
+          </div>
+          <div class="kpi-card">
+            <span class="kpi-title">Top Country Demanded</span>
+            <span class="kpi-value">United States</span>
+            <span class="kpi-delta">42% of applicants</span>
+          </div>
+        </div>
+
+        <!-- Leads Table Controls -->
+        <div class="table-controls">
+          <input type="text" id="leadSearchInput" placeholder="Search applicant by name, email, or country..." class="form-control table-search">
+          <div class="filter-pills" id="leadStatusFilters">
+            <button class="pill active" data-filter="all">All (12)</button>
+            <button class="pill" data-filter="New">New</button>
+            <button class="pill" data-filter="Contacted">Contacted</button>
+            <button class="pill" data-filter="In Review">In Review</button>
+            <button class="pill" data-filter="Visa Approved">Visa Approved</button>
+          </div>
+        </div>
+
+        <!-- Leads Table -->
+        <div class="table-responsive">
+          <table class="leads-table">
+            <thead>
+              <tr>
+                <th>Applicant Name</th>
+                <th>Contact</th>
+                <th>Target Country</th>
+                <th>Program</th>
+                <th>Score</th>
+                <th>Status</th>
+                <th>Action</th>
+              </tr>
+            </thead>
+            <tbody id="leadsTableBody">
+              <!-- Rendered via JS -->
+            </tbody>
+          </table>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Consultation Modal -->
+  <div class="modal-overlay" id="consultationModal" role="dialog" aria-hidden="true">
+    <div class="modal-window">
+      <button class="modal-close" id="closeConsultationModal" aria-label="Close dialog">&times;</button>
+      <div class="modal-header">
+        <h3>Book Free 1-on-1 Consultation</h3>
+        <p>Talk to our certified overseas counselor to plan your application roadmap.</p>
+      </div>
+
+      <form id="consultationForm" novalidate>
+        <div class="form-group">
+          <label for="fullName">Full Name *</label>
+          <input type="text" id="fullName" class="form-control" placeholder="e.g. Harika Velpula" required>
+          <span class="form-error" id="nameError">Please enter your full name.</span>
+        </div>
+
+        <div class="form-group">
+          <label for="emailAddr">Email Address *</label>
+          <input type="email" id="emailAddr" class="form-control" placeholder="name@example.com" required>
+          <span class="form-error" id="emailError">Please enter a valid email address.</span>
+        </div>
+
+        <div class="form-group">
+          <label for="phoneNum">Phone / WhatsApp Number *</label>
+          <input type="tel" id="phoneNum" class="form-control" placeholder="e.g. +91 98765 43210" required>
+          <span class="form-error" id="phoneError">Please provide a 10-digit contact number.</span>
+        </div>
+
+        <div class="form-grid">
+          <div class="form-group">
+            <label for="preferredCountry">Preferred Country</label>
+            <select id="preferredCountry" class="form-control">
+              <option value="USA">United States</option>
+              <option value="UK">United Kingdom</option>
+              <option value="Canada">Canada</option>
+              <option value="Australia">Australia</option>
+              <option value="Germany">Germany</option>
+            </select>
+          </div>
+          <div class="form-group">
+            <label for="intakeYear">Intake Target</label>
+            <select id="intakeYear" class="form-control">
+              <option value="Fall 2027">Fall 2027</option>
+              <option value="Spring 2027">Spring 2027</option>
+              <option value="Fall 2028">Fall 2028</option>
+            </select>
+          </div>
+        </div>
+
+        <div class="form-group">
+          <label for="userNotes">Questions / Current Status (Optional)</label>
+          <textarea id="userNotes" rows="2" class="form-control" placeholder="Mention your degree, GPA, or any specific queries..."></textarea>
+        </div>
+
+        <button type="submit" class="btn btn-primary btn-block" id="submitFormBtn">Confirm & Book Free Session</button>
+      </form>
+    </div>
+  </div>
+
+  <!-- Notification Toast -->
+  <div class="toast-container" id="toastContainer"></div>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="container footer-content">
+      <div class="footer-col brand-col">
+        <div class="logo-mark">A</div>
+        <h3>Alzato Overseas</h3>
+        <p>A bridge between your dream and destination. Operating in partnership with The HOCH / Color Sky Technologies, Hyderabad.</p>
+        <p class="brand-credits">Frontend Project designed & developed for Academic Internship Defense Viva 2026–2027.</p>
+      </div>
+
+      <div class="footer-col">
+        <h4>Destinations</h4>
+        <ul>
+          <li><a href="#universities">Study in USA</a></li>
+          <li><a href="#universities">Study in UK</a></li>
+          <li><a href="#universities">Study in Canada</a></li>
+          <li><a href="#universities">Study in Australia</a></li>
+          <li><a href="#universities">Study in Germany</a></li>
+        </ul>
+      </div>
+
+      <div class="footer-col">
+        <h4>Tools & Services</h4>
+        <ul>
+          <li><a href="#calculator">Eligibility Calculator</a></li>
+          <li><a href="#universities">University Explorer</a></li>
+          <li><a href="#dashboard">Counselor Lead Management</a></li>
+          <li><a href="#home">Visa Guidance</a></li>
+        </ul>
+      </div>
+
+      <div class="footer-col">
+        <h4>Contact & Office</h4>
+        <p><strong>Admin Office:</strong> RTC Cross Road, Indira Park Road, Hyderabad, Telangana – 500020</p>
+        <p><strong>Email:</strong> contact@thehoch.in | info@alzato.com</p>
+        <p><strong>Phone:</strong> +91 76720 18881</p>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <div class="container text-center">
+        <p>© 2026 Alzato Overseas & The HOCH. Developed by Velpula Harika (Roll No: 2303A510I0, SR University).</p>
+      </div>
+    </div>
+  </footer>
+
+  <script src="js/data.js"></script>
+  <script src="js/app.js"></script>
+</body>
+</html>
